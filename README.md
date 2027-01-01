@@ -91,7 +91,7 @@ Restock: Eggs (tray),Soap Bar,Tea Leaves 250g
 
 1. Clone this repository or download the `.ipynb` notebook file.
 
-2. Open it in ***Jupyter Notebook***, ***JupyterLab***, ***VS Code***, or *** Google Colab***.
+2. Open it in ***Jupyter Notebook***, ***JupyterLab***, ***VS Code***, or ***Google Colab***.
 
 3. Run the cells sequentially starting from the top (`The data` cell) so that dictionary updates (such as price adjustments and stock deductions) execute in the intended order.
 
