@@ -101,3 +101,6 @@ Restock: Eggs (tray),Soap Bar,Tea Leaves 250g
 
 ***Python 3.x*** (uses built-in Python data types only; no third-party packages required).
 
+## Article about this Project
+This is a link to my article explaining how i worked around to get the project done. <https://dev.to/leonardmwilu139/turning-raw-sales-into-insights-building-a-weekly-report-for-mama-le-general-shop-in-plain-python-k8>
+
