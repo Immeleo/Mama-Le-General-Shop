@@ -2,7 +2,7 @@
 
 
 
-A hands-on Python project analyzing one week of sales, inventory, and customer transaction data for \*\*Mama Le General Shop\*\*, a retail shop located in Kayole, Nairobi. 
+A hands-on Python project analyzing one week of sales, inventory, and customer transaction data for ***Mama Le General Shop***, a retail shop located in Kayole, Nairobi. 
 
 
 
